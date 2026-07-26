@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "id": "clumps",
+  "version": "${version}",
+  "name": "Clumps",
+  "description": "Clumps XP orbs together to reduce lag",
+  "authors": [
+    "kiratoxln"
+  ],
+  "contact": {},
+  "license": "MIT",
+  "icon": "assets/clumps/icon.png",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.clumps.Clumps"
+    ],
+    "client": [
+      "com.clumps.client.ClumpsClient"
+    ]
+  },
+  "mixins": [],
+  "depends": {
+    "fabricloader": ">=0.19.3",
+    "fabric": "*",
+    "minecraft": "1.21.1"
+  }
+}
